@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 12.984,
+  "time": 12.908,
   "errors": [],
   "tasks": [
     {
@@ -81,7 +81,7 @@
           "rows": 129963
         }
       },
-      "time": 2.387,
+      "time": 2.403,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -187,7 +187,7 @@
           "rows": 126849
         }
       },
-      "time": 2.289,
+      "time": 2.276,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -293,7 +293,7 @@
           "rows": 143999
         }
       },
-      "time": 2.605,
+      "time": 2.586,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -399,7 +399,7 @@
           "rows": 149952
         }
       },
-      "time": 2.717,
+      "time": 2.685,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -505,7 +505,7 @@
           "rows": 155874
         }
       },
-      "time": 2.87,
+      "time": 2.84,
       "scope": [
         "hash-count-error",
         "byte-count-error",
